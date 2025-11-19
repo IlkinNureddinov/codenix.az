@@ -1,0 +1,152 @@
+.previewModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.previewBackdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(30, 41, 59, 0.7);
+  z-index: 1001;
+}
+.previewImg {
+  position: relative;
+  z-index: 1002;
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  background: #fff;
+  padding: 8px;
+}
+.labImageGallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  justify-items: center;
+  margin-bottom: 22px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.labImageGallery img,
+.labImage {
+  width: 100%;
+  max-width: 220px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(37,99,235,0.10);
+  border: 2px solid #e3edff;
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .labImageGallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .labImageGallery {
+    grid-template-columns: 1fr;
+  }
+  .labImage {
+    max-width: 98vw;
+  }
+}
+
+.labDetail {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+
+  max-width: 100%;
+  padding-bottom: 40px;
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 32px 20px 32px;
+  background: linear-gradient(90deg, #e3edff 0%, #f8fafc 100%);
+}
+.header h1 {
+  margin: 18px 0 10px 0;
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.header p {
+  font-size: 1.15rem;
+  margin-bottom: 0;
+  color: #555;
+}
+.content {
+  padding: 32px 32px 24px 32px;
+}
+.content h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+  border-bottom: 1.5px solid #e3edff;
+  padding-bottom: 6px;
+}
+.notFound {
+  text-align: center;
+  padding: 60px 0;
+  color: #d32f2f;
+}
+
+.extraSection {
+  margin-top: 36px;
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 32px 28px;
+  box-shadow: 0 2px 16px rgba(37,99,235,0.07);
+  border: 1.5px solid #e3edff;
+}
+.extraSection h3 {
+  font-size: 1.35rem;
+  margin-bottom: 16px;
+  color: #2563eb;
+  font-weight: 700;
+}
+.labImageWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+.labImage {
+  max-width: 340px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(37,99,235,0.10);
+  border: 2px solid #e3edff;
+}
+.extraSection h4 {
+  margin-top: 22px;
+  font-size: 1.1rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+.extraSection ul {
+  margin: 8px 0 18px 0;
+  padding-left: 22px;
+}
+.extraSection li {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: #333;
+  line-height: 1.7;
+}

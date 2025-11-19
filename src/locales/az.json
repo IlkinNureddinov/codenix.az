@@ -1,0 +1,112 @@
+{
+  "header": {
+    "Fullname": "İlkin Nurəddinov",
+    "language": "Dil",
+    "english": "İngilis dili",
+    "azerbaijani": "Azərbaycan dili",
+    "home": "Ana Səhifə",
+    "about": "Haqqımda",
+    "labs": "Laboratoriyalar",
+    "blog": "Bloq",
+    "contact": "Əlaqə"
+  },
+  "home": {
+    "title": "Linux və Şəbəkə Dünyasına Xoş Gəlmisiniz",
+    "subtitle": "Praktik təcrübə, laboratoriyalar və texnologiya sahəsində dərin bilik"
+  },
+  "about": {
+    "title": "Haqqımda",
+    "fullname": "İlkin Nurəddinov",
+    "role": "Linux Administratoru & Şəbəkə Mütəxəssisi",
+    "desc": "Bakı, Azərbaycan mərkəzli sistem administratoru. Linux mühitləri, şəbəkə konfiqurasiyası və texnologiya sahəsində təcrübə paylaşıram.",
+    "tags": {
+      "linux": "Linux",
+      "linuxDesc": "Linux sistemləri və idarəetmə",
+      "linuxContent": "Müxtəlif Linux distributivləri və server idarəetməsi üzrə təcrübə.",
+      "networking": "Şəbəkə",
+      "networkingDesc": "Şəbəkə konfiqurasiyası və problemlərin həlli",
+      "networkingContent": "Şəbəkə qurulması, təhlükəsizlik və protokollar üzrə praktiki bilik.",
+      "sysadmin": "Sistem Admin",
+      "sysadminDesc": "Sistem idarəetməsi və avtomatlaşdırma",
+      "sysadminContent": "Serverlərin idarə olunması, avtomatlaşdırma və IT infrastrukturunun idarə edilməsi."
+    }
+  },
+  "labs": {
+    "title": "Laboratoriyalar",
+    "detail_title": "Laboratoriya detalları",
+    "linux": {
+      "title": "Linux Laboratoriyaları",
+      "description": "Praktik Linux idarəetmə məşqləri və konfiqurasiyalar",
+      "detail": "Praktik Linux idarəetmə məşqləri və konfiqurasiyalar. İstifadəçi idarəetməsi, fayl icazələri, xidmətlərin qurulması, shell skriptləri və problemlərin həlli üzrə real tapşırıqlar."
+    },
+    "networking": {
+      "title": "Şəbəkə Laboratoriyaları",
+      "description": "Şəbəkə anlayışları və real cihaz konfiqurasiyaları üzrə praktik təcrübə",
+      "detail": "Şəbəkə anlayışları, cihazların konfiqurasiyası, marşrutlaşdırma, switch-lər və şəbəkə problemlərinin həlli üzrə praktiki laboratoriyalar."
+    },
+    "sysadmin": {
+      "title": "Sistem Admin Laboratoriyaları",
+      "description": "Sistem idarəetmə tapşırıqları, monitorinq və baxım",
+      "detail": "Sistem idarəetmə tapşırıqları, monitorinq, baxım, avtomatlaşdırma və infrastrukturun idarə olunması."
+    },
+    "not_found": "Laboratoriya tapılmadı.",
+    "read_more": "Dəvamını oxu"
+  },
+  "blog": {
+    "title": "Bloq",
+    "tag": {
+      "linux": "Linux"
+    },
+    "reading_time": "8 dəq",
+    "ubuntu": {
+      "title": "Ubuntu Server 22.04 Quraşdırılması və Konfiqurasiyası",
+      "description": "Ubuntu Server 22.04 quraşdırılması və əsas konfiqurasiya addımları haqqında ətraflı məlumat.",
+      "date": "2025-01-15"
+    },
+    "second": {
+      "title": "Cisco Router və Switch Konfiqurasiyası",
+      "description": "Cisco cihazlarının ilkin konfiqurasiyası, VLAN qurulması və əsas şəbəkə təhlükəsizlik parametrlərinin tənzimlənməsi.",
+      "date": "2025-02-05"
+    },
+    "third": {
+      "title": "Ansible ilə Server Avtomatlaşdırılması",
+      "description": "Ansible istifadə edərək Linux serverlərinin avtomatik idarə olunması və konfiqurasiyasının həyata keçirilməsi.",
+      "date": "2025-03-12"
+    },
+    "read_more": "Dəvamını oxu"
+  },
+  "contact": {
+    "title": "Əlaqə",
+    "get_in_touch": "Əlaqə saxla",
+    "email_label": "E-poçt",
+    "phone_label": "Telefon",
+    "location_label": "Yer",
+    "email_value": "nureddinov36@gmail.com",
+    "phone_value": "+994 50 493 17 34",
+    "location_value": "Bakı, Azərbaycan",
+    "form": {
+      "name_label": "Ad",
+      "email_label": "E-poçt",
+      "message_label": "Mesaj",
+      "submit_button": "Mesaj Göndər",
+      "sending": "Göndərilir...",
+      "success_message": "Mesajınız uğurla göndərildi!",
+      "error_message": "Mesaj göndərilərkən xəta baş verdi."
+    }
+  },
+  "footer": {
+    "logo": {
+      "alt": "İlkin Nurəddinov Loqosu",
+      "name": "İlkin Nurəddinov",
+      "description": "Linux Administratoru & Şəbəkə Mütəxəssisi"
+    },
+    "quick_links": "Sürətli Keçidlər",
+    "categories": {
+      "title": "Kateqoriyalar",
+      "linux": "Linux",
+      "network": "Şəbəkə",
+      "tutorials": "Təlimatlar"
+    },
+    "copyright": "© 2025 İlkin Nurəddinov. Bütün hüquqlar qorunur."
+  }
+}

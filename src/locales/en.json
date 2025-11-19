@@ -1,0 +1,114 @@
+{
+  "header": {
+    "Fullname": "Ilkin Nureddinov",
+    "language": "Language",
+    "english": "English",
+    "azerbaijani": "Azerbaijani",
+    "home": "Home",
+    "about": "About",
+    "labs": "Labs",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Welcome to the World of Linux and Networking",
+    "subtitle": "Practical experience, labs, and deep knowledge in technology"
+  },
+  "about": {
+    "title": "About",
+    "fullname": "Ilkin Nureddinov",
+    "role": "Linux Administrator & Network Specialist",
+    "desc": "System administrator based in Baku, Azerbaijan. Sharing experience in Linux environments, network configuration, and technology.",
+    "tags": {
+      "linux": "Linux",
+      "linuxDesc": "Linux systems and administration",
+      "linuxContent": "Experience with various Linux distributions and server management.",
+      "networking": "Networking",
+      "networkingDesc": "Network configuration and troubleshooting",
+      "networkingContent": "Practical knowledge in network setup, security, and protocols.",
+      "sysadmin": "System Admin",
+      "sysadminDesc": "System administration and automation",
+      "sysadminContent": "Managing servers, automation, and IT infrastructure."
+    }
+  },
+  "labs": {
+    "title": "Labs",
+    "detail_title": "Lab Details",
+    "linux": {
+      "title": "Linux Labs",
+      "description": "Practical Linux administration exercises and configurations",
+      "detail": "Practical Linux administration exercises and configurations. Learn user management, file permissions, service setup, shell scripting, and troubleshooting in real-world scenarios."
+    },
+    "networking": {
+      "title": "Networking Labs",
+      "description": "Hands-on networking concepts and real device configurations",
+      "detail": "Explore networking concepts, device configuration, routing, switching, and network troubleshooting with practical labs."
+    },
+    "sysadmin": {
+      "title": "System Admin Labs",
+      "description": "System administration tasks, monitoring and maintenance",
+      "detail": "System administration tasks including monitoring, maintenance, automation, and infrastructure management."
+    },
+    "not_found": "Lab not found.",
+    "read_more": "Read more"
+  },
+  "blog": {
+    "title": "Blog",
+    "tag": {
+      "linux": "Linux",
+      "networking": "Networking",
+      "devops": "DevOps"
+    },
+    "reading_time": "8 min",
+    "ubuntu": {
+      "title": "Ubuntu Server 22.04 Installation and Configuration",
+      "description": "Detailed information about Ubuntu Server 22.04 installation and basic configuration steps.",
+      "date": "2025-01-15"
+    },
+    "second": {
+      "title": "Cisco Router and Switch Configuration",
+      "description": "Initial setup of Cisco devices, VLAN creation, and configuration of basic network security parameters.",
+      "date": "2025-02-05"
+    },
+    "third": {
+      "title": "Server Automation with Ansible",
+      "description": "Using Ansible to automate Linux server management and configuration deployment.",
+      "date": "2025-03-12"
+    },
+    "read_more": "Read more"
+  },
+  "contact": {
+    "title": "Contact",
+    "get_in_touch": "Get in touch",
+    "email_label": "Email",
+    "phone_label": "Phone",
+    "location_label": "Location",
+    "email_value": "nureddinov36@gmail.com",
+    "phone_value": "+994 50 493 17 34",
+    "location_value": "Baku, Azerbaijan",
+    "form": {
+      "name_label": "Name",
+      "email_label": "Email",
+      "message_label": "Message",
+      "submit_button": "Send Message",
+      "sending": "Sending...",
+      "success_message": "Your message has been sent successfully!",
+      "error_message": "An error occurred while sending the message."
+    }
+  },
+  "footer": {
+    "logo": {
+      "alt": "Ilkin Nureddinov Logo",
+      "name": "Ilkin Nureddinov",
+      "description": "Linux Administrator & Network Specialist"
+    },
+    "quick_links": "Quick Links",
+    "categories": {
+      "title": "Categories",
+      "linux": "Linux",
+      "network": "Network",
+      "tutorials": "Tutorials"
+    },
+    "copyright": "© 2025 Ilkin Nureddinov. All rights reserved."
+  }
+}
